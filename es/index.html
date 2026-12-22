@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ezequiel Molina</title>
+<meta name="description" content="Ezequiel Molina, economista sénior del Banco Mundial. Equipos y bienes públicos para los sistemas educativos en más de 25 países; desde 2023, punto focal regional para IA y educación en América Latina y el Caribe.">
+<meta property="og:title" content="Ezequiel Molina">
+<meta property="og:description" content="Ezequiel Molina, economista sénior del Banco Mundial. Equipos y bienes públicos para los sistemas educativos en más de 25 países; desde 2023, punto focal regional para IA y educación en América Latina y el Caribe.">
+<meta property="og:image" content="https://ezemolina.org/img/colegio.jpg">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="https://ezemolina.org/">
+<link rel="alternate" hreflang="es" href="https://ezemolina.org/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #14171F; --text: #3A3F4B; --soft: #6A6F7C; --rule: #E4E2DC;
+    --accent: #C2500F; --accent-d: #A4430C; --tray: #F4F4F3; --dark: #1D1814; --grid: #dfe7f0;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --air: clamp(72px, 9vw, 132px);
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 18px; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { margin: 0; background: #fff; color: var(--text); font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.62; text-rendering: optimizeLegibility; }
+  h1, h2, h3 { font-family: var(--serif); color: var(--ink); font-weight: 500; letter-spacing: -0.012em; margin: 0; }
+  p { margin: 0 0 14px; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(58,63,75,.45); }
+  a:hover { color: var(--accent-d); text-decoration-color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .nb { white-space: nowrap; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 16px; top: 12px; background: #fff; color: var(--ink); padding: 6px 10px; z-index: 20; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
+  section { padding: var(--air) 0; }
+
+  /* barra y portada */
+  .nav { position: absolute; top: 0; left: 0; right: 0; z-index: 5; color: #fff; }
+  .nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 76px; }
+  .nav .name { font-family: var(--serif); font-size: 1.22rem; font-weight: 600; text-decoration: none; color: #fff; }
+  .nav ul { list-style: none; display: flex; gap: 30px; margin: 0; padding: 0; font-size: 0.86rem; }
+  .nav ul a { text-decoration: none; color: rgba(255,255,255,.9); }
+  .nav ul a:hover { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.7); }
+  .nav .otra { border: 1px solid rgba(255,255,255,.55); border-radius: 999px; padding: 5px 13px; }
+  .hero { position: relative; min-height: min(88vh, 780px); display: flex; align-items: flex-end; color: #fff; background: #14171F url("../img/colegio.jpg") center 42% / cover no-repeat; }
+  .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(13,15,21,.9) 0%, rgba(13,15,21,.62) 34%, rgba(13,15,21,.2) 62%, rgba(13,15,21,.42) 100%); }
+  .hero .wrap { position: relative; width: 100%; padding-top: 150px; padding-bottom: 76px; }
+  .hero h1 { color: #fff; font-size: clamp(2.5rem, 6.1vw, 4.5rem); line-height: 1.03; max-width: 17ch; margin: 0 0 22px; text-wrap: balance; }
+  .hero p { font-size: 1.14rem; line-height: 1.55; max-width: 48ch; color: rgba(255,255,255,.92); margin: 0 0 30px; }
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 13px 24px; border-radius: 999px; font-weight: 600; font-size: 0.92rem; text-decoration: none; }
+  .btn.fill { background: var(--accent); color: #fff; }
+  .btn.fill:hover { background: var(--accent-d); color: #fff; }
+  .btn.line { border: 1.5px solid rgba(255,255,255,.72); color: #fff; }
+  .btn.line:hover { background: rgba(255,255,255,.12); color: #fff; }
+  .hero .cap { position: absolute; right: 32px; bottom: 22px; font-size: 0.72rem; color: rgba(255,255,255,.7); }
+
+  /* presentación */
+  .intro .wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); column-gap: 88px; align-items: start; }
+  .big { font-family: var(--serif); color: var(--ink); font-size: clamp(1.55rem, 2.7vw, 2.2rem); line-height: 1.27; letter-spacing: -0.012em; margin: 0; }
+  .intro aside p { font-size: 0.98rem; }
+  .who { display: flex; gap: 16px; align-items: center; margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  .who img { width: 104px; height: 104px; object-fit: cover; object-position: 50% 22%; border-radius: 50%; filter: grayscale(1) contrast(1.04); }
+  .who .n { font-family: var(--serif); color: var(--ink); font-size: 1.05rem; font-weight: 600; line-height: 1.2; }
+  .who .w { font-size: 0.8rem; color: var(--soft); }
+
+  /* la pregunta */
+  .ask { background: var(--tray); }
+  .ask h2 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.1; max-width: 27ch; text-wrap: balance; }
+  .ask .bajada { max-width: 54ch; margin: 22px 0 44px; font-size: 1.04rem; }
+  .sheet { position: relative; padding: 42px 46px 40px 108px; border: 1px solid #cdd6e1; background-color: #fff;
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px; background-position: -1px -1px; font-family: var(--serif); color: var(--ink); }
+  .sheet::before { content: ""; position: absolute; left: 74px; top: 0; bottom: 0; width: 1.5px; background: #e9b39d; }
+  .q-top { display: grid; grid-template-columns: minmax(0, 430px) minmax(0, 1fr); column-gap: 64px; align-items: start; }
+  .q-label { margin: 0 0 12px; font-style: italic; color: var(--soft); font-size: 0.95rem; }
+  .q-text { font-size: 2.15rem; line-height: 1.2; margin: 0 0 26px; font-weight: 500; }
+  .opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 14px; max-width: 400px; }
+  .opts button { font: inherit; font-size: 1.42rem; color: var(--ink); background: #fff; cursor: pointer; border: 1px solid #aab4c1; border-radius: 0; padding: 9px 14px 8px; text-align: left; display: flex; gap: 14px; align-items: baseline; }
+  .opts button i { font-size: 0.86rem; color: var(--soft); font-style: italic; min-width: 14px; }
+  .opts button:hover { border-color: var(--ink); }
+  .opts button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1.5px var(--accent); }
+  .notes { min-height: 214px; color: var(--accent-d); font-size: 0.99rem; line-height: 1.5; }
+  .notes .pick { color: var(--soft); font-style: italic; margin: 46px 0 0; }
+  .note h3 { font-size: 1.16rem; font-weight: 600; margin: 0 0 10px; color: var(--accent-d); }
+  .note dl { margin: 0; }
+  .note dt { font-style: italic; margin-top: 9px; font-size: 0.88rem; color: var(--accent); }
+  .note dd { margin: 0; color: #5a2a10; }
+  .js .note { display: none; }
+  .js .note.on { display: block; }
+  .js.all .note { display: block; margin-bottom: 22px; }
+  .js.all .pick, .js.picked .pick { display: none; }
+  .all-link { font: inherit; font-size: 0.86rem; color: var(--soft); background: none; border: 0; padding: 0; margin-top: 18px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+  .ask figure { margin: 0; }
+  .ask figcaption { margin: 16px 0 0; max-width: 70ch; color: var(--soft); font-size: 0.86rem; }
+
+  /* trabajo */
+  .sec-h { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.08; margin: 0 0 64px; }
+  .plate { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); column-gap: 84px; align-items: center; }
+  .plate + .plate { margin-top: clamp(72px, 9vw, 124px); }
+  .plate.flip .fig { order: 2; }
+  .fig { background: var(--tray); border-radius: 14px; padding: 40px; display: flex; justify-content: center; align-items: center; gap: 26px; min-height: 440px; overflow: hidden; }
+  .fig img { max-height: 430px; width: auto; border-radius: 5px; box-shadow: 0 1px 2px rgba(20,23,31,.08), 0 22px 44px -26px rgba(20,23,31,.5); }
+  .fig.photo { padding: 0; min-height: 0; }
+  .fig.photo img { max-height: none; width: 100%; height: 100%; aspect-ratio: 16 / 11; object-fit: cover; border-radius: 0; box-shadow: none; }
+  .fig.pair, .fig.fan { padding: 34px 28px; min-height: 400px; }
+  .fig.pair { gap: 0; }
+  .fig.pair img { height: auto; max-height: none; min-width: 0; }
+  .fig.pair img:nth-child(1) { width: 49%; transform: rotate(-3deg); }
+  .fig.pair img:nth-child(2) { width: 57%; margin-left: -6%; transform: translateY(26px); }
+  .fig.fan { gap: 0; }
+  .fig.fan img { width: 41%; height: auto; max-height: none; min-width: 0; }
+  .fig.fan img + img { margin-left: -11%; }
+  .fig.fan img:nth-child(1) { transform: rotate(-5deg); }
+  .fig.fan img:nth-child(2) { transform: translateY(-10px); z-index: 2; }
+  .fig.fan img:nth-child(3) { transform: rotate(5deg); }
+  .fig img.hoja { width: 100%; max-height: none; background: #fff; }
+  .mapa { width: 100%; background: #fff; border-radius: 6px; padding: 8px 32px; box-shadow: 0 1px 2px rgba(20,23,31,.08), 0 22px 44px -26px rgba(20,23,31,.5); }
+  .mapa a { display: block; padding: 19px 0 18px; border-top: 1px solid var(--rule); text-decoration: none; }
+  .mapa a b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.28rem; line-height: 1.25; color: var(--ink); }
+  .mapa a span { font-size: 0.92rem; color: var(--soft); }
+  .mapa a:hover b { color: var(--accent-d); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+  .mapa .cab { border-top: 0; display: flex; align-items: center; gap: 12px; padding: 20px 0; }
+  .mapa .cab svg { width: 52px; height: 24px; flex: none; }
+  .mapa .cab b { font-size: 1.6rem; font-weight: 600; }
+  .mapa .cab span { margin-left: auto; white-space: nowrap; }
+  .k { font-size: 0.8rem; color: var(--accent); font-weight: 600; margin: 0 0 10px; }
+  .plate h3 { font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.12; margin: 0 0 8px; }
+  .plate .s { font-family: var(--serif); font-style: italic; color: var(--soft); font-size: 1.1rem; line-height: 1.4; margin: 0 0 18px; }
+  .links { display: flex; flex-wrap: wrap; column-gap: 22px; row-gap: 6px; margin: 20px 0 0; font-size: 0.9rem; font-weight: 600; }
+  .links a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 5px; }
+  .links a:hover { color: var(--accent-d); }
+  .mini { margin: 26px 0 0; display: grid; grid-template-columns: 180px 1fr; gap: 16px; align-items: center; }
+  .mini img { border-radius: 6px; border: 1px solid var(--rule); }
+  .mini span { font-size: 0.8rem; color: var(--soft); }
+
+  /* ideas */
+  .ideas { background: var(--dark); color: rgba(255,255,255,.8); }
+  .ideas .sec-h { color: #fff; }
+  .ideas ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 56px; counter-reset: i; }
+  .ideas li { counter-increment: i; border-top: 1px solid rgba(255,255,255,.28); padding-top: 22px; }
+  .ideas li::before { content: counter(i); font-family: var(--serif); font-style: italic; color: #E8905A; font-size: 1.05rem; }
+  .ideas h3 { color: #fff; font-size: 1.52rem; line-height: 1.2; margin: 10px 0 14px; }
+  .ideas p { font-size: 0.95rem; }
+  .ideas .links a { color: #fff; text-decoration-color: #E8905A; }
+  .ideas .links a:hover { color: #E8905A; }
+
+  /* en curso, textos, sobre mí */
+  .lab ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 56px; }
+  .lab li { border-top: 1px solid var(--rule); padding-top: 20px; }
+  .lab h3 { font-size: 1.32rem; margin: 0 0 10px; }
+  .lab p { font-size: 0.93rem; }
+  .writing { background: var(--tray); }
+  .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 80px; }
+  .sub { font-size: 0.8rem; font-weight: 600; color: var(--accent); margin: 0 0 16px; }
+  .cols .sub + ul + .sub { margin-top: 44px; }
+  .plain { list-style: none; margin: 0; padding: 0; }
+  .plain li { margin: 0 0 18px; }
+  .plain a { font-family: var(--serif); color: var(--ink); font-size: 1.1rem; line-height: 1.32; text-decoration-color: rgba(20,23,31,.28); }
+  .plain .by { color: var(--soft); font-size: 0.82rem; display: block; margin-top: 3px; }
+  .rest { margin-top: 30px; font-size: 0.93rem; }
+  .about .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 280px; column-gap: 96px; align-items: start; }
+  .about h2 { font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.08; margin: 0 0 26px; }
+  .about p { max-width: 62ch; }
+  .contact { list-style: none; margin: 0; padding: 0; font-size: 0.93rem; }
+  .contact li { margin: 0 0 7px; }
+  footer { border-top: 1px solid var(--rule); padding: 26px 0 44px; color: var(--soft); font-size: 0.78rem; }
+  footer .wrap { display: grid; grid-template-columns: 180px minmax(0, 1fr); column-gap: 64px; }
+
+  @media (max-width: 920px) {
+    html { font-size: 17px; }
+    .wrap { padding: 0 22px; }
+    .nav ul li:not(.keep) { display: none; }
+    .hero { min-height: 640px; }
+    .hero .wrap { padding-bottom: 60px; }
+    .hero .cap { right: 22px; bottom: 14px; }
+    .intro .wrap, .plate, .cols, .about .wrap, footer .wrap { grid-template-columns: minmax(0, 1fr); row-gap: 34px; }
+    .plate.flip .fig { order: 0; }
+    .fig { min-height: 0; padding: 28px; }
+    .fig img { max-height: 340px; }
+    .sec-h { margin-bottom: 40px; }
+    .ideas ol, .lab ul { grid-template-columns: minmax(0, 1fr); row-gap: 34px; }
+    .sheet { padding: 26px 18px 26px 44px; background-size: 20px 20px; }
+    .sheet::before { left: 28px; }
+    .q-top { grid-template-columns: minmax(0, 1fr); row-gap: 22px; }
+    .q-text { font-size: 1.7rem; }
+    .notes { min-height: 0; }
+    .notes .pick { margin-top: 0; }
+    .cols .sub + ul + .sub { margin-top: 34px; }
+    .cols > div + div { margin-top: 10px; }
+    .mini { grid-template-columns: 130px 1fr; }
+    .mapa { padding: 4px 22px; }
+    .mapa .cab { gap: 9px; }
+    .mapa .cab svg { width: 40px; }
+    .mapa .cab b { font-size: 1.35rem; }
+    .mapa .cab span { font-size: 0.82rem; }
+    .fig:has(.hoja) { padding: 12px; }
+  }
+  @media print { .nav, .btns, .all-link { display: none; } .js .note { display: block; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Ir al trabajo</a>
+
+<nav class="nav" aria-label="Ezequiel Molina">
+  <div class="wrap">
+    <a class="name" href="#top">Ezequiel Molina</a>
+    <ul>
+      <li><a href="#work">Trabajo</a></li>
+      <li><a href="#ideas">Ideas</a></li>
+      <li><a href="#publications">Textos</a></li>
+      <li><a href="#about">Sobre mí</a></li>
+      <li class="keep"><a class="otra" href="../" lang="en">English</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Formo equipos que crean bienes públicos para los sistemas educativos.</h1>
+    <p>Soy economista sénior en el Banco Mundial. He trabajado en más de 25 países de África, Asia Oriental y el Pacífico, América Latina y Asia Meridional.</p>
+    <div class="btns"><a class="btn fill" href="#work">Ver el trabajo</a><a class="btn line" href="mailto:molina@worldbank.org">Escribirme</a></div>
+  </div>
+  <span class="cap">Un colegio público de Lima, Perú</span>
+</header>
+
+<section class="intro">
+  <div class="wrap">
+    <p class="big">Los equipos que he dirigido crearon Teach, la herramienta de observación de aula que hoy se usa en más de 50 países, y Coach, el programa del Banco Mundial para mejorar la formación docente.</p>
+    <aside>
+      <p>En 2025 nuestro equipo fue uno de los siete ganadores de los primeros <a href="https://www.worldbank.org/ext/en/what-we-do/innovation">Premios a la Innovación del Grupo Banco Mundial</a>.</p>
+      <p>Desde 2023 soy el punto focal regional del Banco para IA y educación en América Latina y el Caribe, desde Lima. Construimos herramientas para colegios públicos junto con gobiernos y empresas locales, y después las ponemos a prueba.</p>
+      <div class="who">
+        <img src="../img/retrato.jpg" alt="Retrato de Ezequiel Molina" width="104" height="104">
+        <div><div class="n">Ezequiel Molina</div><div class="w">Lima, Perú · <a href="https://www.linkedin.com/in/ezequiel-molina-8a636884/">LinkedIn</a> · <a href="../Ezequiel_Molina_CV.pdf">CV (PDF)</a></div></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="ask">
+  <div class="wrap">
+    <h2>¿Cuándo la IA ayuda a aprender y cuándo solo hace que parezca que se aprende?</h2>
+    <p class="bajada">Esa es la pregunta detrás del trabajo con IA. Parte de la respuesta está en cómo se escribe cada pregunta. Prueba una de nuestro banco de práctica de matemática.</p>
+    <figure id="question">
+      <div class="sheet">
+        <div class="q-top">
+          <div>
+            <p class="q-label">Una pregunta del banco</p>
+            <p class="q-text">Calcula: <span class="nb">−7 − (−3)</span></p>
+            <div class="opts" role="group" aria-label="Opciones de respuesta">
+              <button type="button" data-k="a" aria-pressed="false"><i>a</i>−4</button>
+              <button type="button" data-k="b" aria-pressed="false"><i>b</i>−10</button>
+              <button type="button" data-k="c" aria-pressed="false"><i>c</i>4</button>
+              <button type="button" data-k="d" aria-pressed="false"><i>d</i>10</button>
+            </div>
+            <button type="button" class="all-link" id="all">Ver qué significa cada una de las cuatro</button>
+          </div>
+          <div class="notes" aria-live="polite">
+            <p class="pick">Elige una respuesta, bien o mal.</p>
+            <div class="note" data-k="a"><h3>−4 es correcto.</h3><dl><dt>El razonamiento</dt><dd>Convierte <span class="nb">−(−3)</span> en +3 y calcula <span class="nb">−7 + 3 = −4</span>.</dd><dt>Lo que sigue</dt><dd>Una pregunta más difícil de la misma habilidad. Un acierto todavía no es dominio.</dd></dl></div>
+            <div class="note" data-k="b"><h3>−10 no es un descuido.</h3><dl><dt>Lo que probablemente hizo</dt><dd>Restó 3 en vez de sumarlo, como si restar −3 fuera restar 3.</dd><dt>El error que hay detrás</dt><dd>No convierte la resta del negativo en suma: trata <span class="nb">−(−3)</span> como −3.</dd><dt>La pista escrita para ese error</dt><dd>Si a −7 le quitas una deuda de 3, ¿quedas con más o con menos que −7?</dd></dl></div>
+            <div class="note" data-k="c"><h3>4 está a medio camino.</h3><dl><dt>Lo que probablemente hizo</dt><dd>Hizo <span class="nb">7 − 3 = 4</span> y olvidó que manda el signo de −7.</dd><dt>El error que hay detrás</dt><dd>Llega bien a <span class="nb">−7 + 3</span>, pero deja el resultado sin el signo del número mayor.</dd><dt>La pista escrita para ese error</dt><dd>En <span class="nb">−7 + 3</span>, ¿cuál número tiene mayor valor absoluto y qué signo tiene?</dd></dl></div>
+            <div class="note" data-k="d"><h3>10 sale de una regla aprendida de memoria.</h3><dl><dt>Lo que probablemente hizo</dt><dd>Vio dos signos menos y volvió todo positivo: <span class="nb">7 + 3</span>.</dd><dt>El error que hay detrás</dt><dd>Aplica “dos menos dan más” a toda la expresión y no solo al número que se resta.</dd><dt>La pista escrita para ese error</dt><dd>Al restar −3, ¿cambia también el signo del −7?</dd></dl></div>
+          </div>
+        </div>
+      </div>
+      <figcaption>Las opciones incorrectas de nuestro banco de práctica están escritas para detectar un error específico. Así, cada respuesta le dice al docente, y al software, qué trabajar después.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2 class="sec-h">Trabajo</h2>
+
+    <article class="plate">
+      <div class="fig photo"><img src="../img/tutor.jpg" alt="La mano de un estudiante señala el tutor de matemática en la pantalla de una laptop" width="1400" height="788" loading="lazy"></div>
+      <div>
+        <p class="k">Lima, Perú</p>
+        <h3>Eligiendo Mi Camino</h3>
+        <p class="s">Un tutor de matemática y un orientador vocacional con IA en colegios públicos de secundaria.</p>
+        <p>En 2026, los estudiantes usaron el tutor en la clase de matemática, con su docente, y el orientador en la hora de tutoría. Con Carolina Lopez y Germán Reyes los pusimos a prueba en un ensayo aleatorio con unos 6.000 estudiantes de 110 colegios.</p>
+        <p>También usamos IA para hacer el trabajo. Con ella armamos el banco de más de 4.000 preguntas del tutor en semanas y no en meses. Cada respuesta incorrecta apunta a un error específico, y especialistas en matemática revisaron las preguntas. Cada dos semanas, cada docente de matemática que usaba el tutor recibía un reporte con los errores de su sección y sugerencias de qué hacer, y podía conversarlo con un asistente de IA hecho para eso.</p>
+        <p>En los resultados preliminares, los estudiantes de colegios con el orientador estaban mejor preparados para decidir qué hacer al terminar el colegio, y más estudiantes pensaban inscribirse en un instituto técnico. Son planes, todavía no matrículas. Los resultados de matemática están pendientes.</p>
+        <p>Un programa del Banco Mundial construido con la Dirección Regional de Educación de Lima Metropolitana (DRELM), la empresa peruana uDocz, la universidad UPC y el laboratorio de IA Anthropic. En el ensayo, 88 colegios fueron asignados a usar las herramientas. La DRELM, que depende del Ministerio de Educación, decidió ampliar el programa a más de 500, la mayoría de los colegios públicos de secundaria de Lima: los que tienen internet y laboratorio de computación.</p>
+        <p class="links"><a href="https://www.youtube.com/watch?v=6c1JkF6wrsw">Video: los estudiantes en Lima</a><a href="https://redevidencia.org/iniciativas/eligiendo-mi-camino.html">El programa</a><a href="https://blogs.worldbank.org/en/latinamerica/from-learning-to-earning-an-ai-career-coach-for-students-choosing-what-comes-next">Primeros resultados</a><a href="https://www.socialscienceregistry.org/trials/17917">Registro del ensayo</a></p>
+      </div>
+    </article>
+
+    <article class="plate flip" id="evidencia">
+      <div class="fig">
+        <div class="mapa">
+          <a class="cab" href="https://redevidencia.org/#red"><svg viewBox="0 0 130 60" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30" fill="none" stroke="#14171F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#B8842B" stroke-width="7" stroke-linecap="round"/></svg><b>EvidencIA</b><span>La red</span></a>
+          <a href="https://redevidencia.org/estudios/#es"><b>Revisión viva</b><span>¿Qué encontraron los ensayos?</span></a>
+          <a href="https://mcp.redevidencia.org"><b>Conector</b><span>¿Qué dice la investigación sobre mi pregunta?</span></a>
+          <a href="https://redevidencia.org/#evals"><b>Evals</b><span>¿Esta plataforma está lista para los estudiantes?</span></a>
+        </div>
+      </div>
+      <div>
+        <p class="k">América Latina</p>
+        <h3>EvidencIA</h3>
+        <p class="s">La red latinoamericana de IA y ciencia del aprendizaje.</p>
+        <p>Ministerios, universidades, empresas, laboratorios de IA y colegios, junto con UNESCO y UNICEF, trabajan sobre una misma pregunta: ¿en qué condiciones la IA ayuda a aprender? El Banco Mundial convoca la red. Sumarse es gratis.</p>
+        <p>Sus miembros comparten lo que aprenden en un boletín, seminarios abiertos y una comunidad de práctica. La red también construye tres bienes públicos, y cada uno responde una pregunta distinta.</p>
+        <p class="links"><a href="https://redevidencia.org/#red">La red</a><a href="https://redevidencia.org/estudios/#es">Revisión viva</a><a href="https://mcp.redevidencia.org">Conector</a><a href="https://redevidencia.org/#evals">Evals</a></p>
+      </div>
+    </article>
+
+    <article class="plate" id="living-review">
+      <div class="fig"><img class="hoja" src="../img/revision-es.jpg" alt="Figura de la revisión viva: cada punto es un ensayo de IA generativa, ubicado según su efecto en el aprendizaje y con un color según cómo se usó la IA. El promedio es +0,10 desviaciones estándar." width="1240" height="1000" loading="lazy"></div>
+      <div>
+        <p class="k">De EvidencIA</p>
+        <h3>La revisión viva</h3>
+        <p class="s">Qué encontraron los ensayos sobre IA y aprendizaje. Se actualiza cuando salen nuevos.</p>
+        <p>Reúne los ensayos que midieron lo que aprendieron los estudiantes y pone todos los efectos en la misma escala, para poder compararlos. Puedes filtrar por herramienta, materia o nivel, y abrir cada estudio para ver cómo se calculó su efecto.</p>
+        <p>A diciembre de 2026, la mejora promedio con IA generativa es pequeña y depende del diseño. Un chatbot de uso libre, sin guía, no muestra mejoras en promedio. Con guía, o con un tutor hecho para enseñar, los estudiantes aprenden más en promedio.</p>
+        <p>Nació de una revisión sistemática que escribí con Alegría Burneo, Lelys Dinarte-Diaz y Carolina Lopez para el Informe sobre el Desarrollo Mundial 2026.</p>
+        <p class="links"><a href="https://redevidencia.org/estudios/#es">Explorar la revisión viva</a><a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf">La revisión sistemática (PDF, inglés)</a></p>
+      </div>
+    </article>
+
+    <article class="plate flip" id="connector">
+      <div class="fig"><img src="../img/conector-es.jpg" alt="El conector muestra una respuesta con el estudio, la página y la frase exacta que la respaldan" width="900" height="1125" loading="lazy"></div>
+      <div>
+        <p class="k">De EvidencIA</p>
+        <h3>El conector de EvidencIA</h3>
+        <p class="s">Tu asistente de IA responde con la investigación, y la cita.</p>
+        <p>Lo conectas a Claude, ChatGPT o Gemini y preguntas con tus palabras. El asistente busca en más de 1.900 documentos, enlaza cada fuente, dice qué tan sólida es y avisa cuando no hay evidencia.</p>
+        <p>La revisión viva incluye solo ensayos que midieron aprendizaje. El conector incluye también cómo aprenden las personas y las políticas de IA de 67 países y territorios, así que puede ayudar a un docente a planificar una clase o a un ministerio a redactar una política. Es gratuito y todavía es un prototipo.</p>
+        <p class="links"><a href="https://mcp.redevidencia.org">Conectar tu asistente</a><a href="https://redevidencia.org/#conector">Qué contiene</a></p>
+      </div>
+    </article>
+
+    <article class="plate" id="evals">
+      <div class="fig"><img src="../img/evals-es.jpg" alt="Tapa de un informe de EvidencIA Evals" width="800" height="1133" loading="lazy"></div>
+      <div>
+        <p class="k">De EvidencIA</p>
+        <h3>EvidencIA Evals</h3>
+        <p class="s">Probar una plataforma educativa antes de que la use un estudiante.</p>
+        <p>Antes de que un ministerio adopte una plataforma educativa, alguien debería usarla como la usaría un estudiante: pedir la respuesta, cometer los errores de siempre, decir algo preocupante.</p>
+        <p>EvidencIA Evals lo hace con agentes de IA. Usan la plataforma como lo harían los estudiantes y guardan cada respuesta, y el informe muestra qué funciona y qué corregir antes de que la usen estudiantes de verdad. Ya se usó en plataformas de varios países, y algunas de sus recomendaciones ya se adoptaron.</p>
+        <p class="links"><a href="https://redevidencia.org/#evals">Cómo funciona</a></p>
+      </div>
+    </article>
+
+    <article class="plate flip">
+      <div class="fig pair"><img src="../img/director-libre.jpg" alt="Tapa del libro El Director LIBRE" width="637" height="957" loading="lazy"><img src="../img/ia-en-el-aula.jpg" alt="Tapa de la guía La IA en el Aula" width="800" height="806" loading="lazy"></div>
+      <div>
+        <p class="k">Perú</p>
+        <h3>El Director LIBRE y La IA en el Aula</h3>
+        <p class="s">IA para directores y docentes, hecha con el Ministerio de Educación del Perú.</p>
+        <p>Un libro y un método de formación que muestran a los directores cómo usar la IA para reducir el papeleo y recuperar tiempo para lo pedagógico, y una guía para docentes escrita con docentes de Lima. En el trabajo con docentes nos acompañan Microsoft y la universidad UTP. En un <a href="https://doi.org/10.1596/1813-9450-11476">ensayo aleatorio</a> con 1.269 docentes, los de colegios asignados a la formación usaron más la IA y con mejor criterio, pero no ahorraron tiempo.</p>
+        <p>El Ministerio de Educación del Perú capacitó a <a href="https://www.worldbank.org/en/results/2026/07/02/artificial-intelligence-in-action-in-latin-america-s-schools-evidence-from-peru">más de 6.000 directivos</a> en el método, y los materiales se descargaron más de 27.000 veces.</p>
+        <p>Satya Nadella, director ejecutivo de Microsoft, cerró su presentación en Microsoft Build 2025 con el trabajo con docentes en el Perú.</p>
+        <p>El libro tiene también una versión digital gratuita, que otros países pueden adaptar y usar con su propia clave de IA. La construimos con créditos de IA donados por Anthropic y está en una etapa temprana de prueba. Lo que sigue es un piloto pequeño con directivos, antes de uno más grande.</p>
+        <p class="links"><a href="https://documents1.worldbank.org/curated/en/099731109172514920/pdf/IDU-86373363-2741-4f78-a1cb-be22662e4459.pdf">El libro (PDF)</a><a href="https://documents1.worldbank.org/curated/en/099623210222512099/pdf/IDU-4a732196-e738-4458-9030-995917f3d22e.pdf">La guía para docentes (PDF)</a><a href="https://www.youtube.com/watch?v=HF7HpClQXm4">Video: Nadella y los docentes del Perú</a><a href="https://news.microsoft.com/source/latam/features/ai/world-bank-peru-teachers-copilot/?lang=en">El piloto con docentes, contado por Microsoft</a></p>
+      </div>
+    </article>
+
+    <article class="plate">
+      <div class="fig fan"><img src="../img/teach-ocho.jpg" alt="" width="700" height="906" loading="lazy"><img src="../img/teach-primary.jpg" alt="Tapas del informe Teach, Eight Years On, del manual de Teach Primary y de una nota técnica de Coach" width="700" height="906" loading="lazy"><img src="../img/coach.jpg" alt="" width="700" height="948" loading="lazy"></div>
+      <div>
+        <p class="k">Más de 50 países</p>
+        <h3>Teach y Coach</h3>
+        <p class="s">Lo que pasa en el aula, medido y mejorado.</p>
+        <p>Teach es una herramienta gratuita de observación de aula. Empezó en cuatro países piloto y hoy se usa en más de 50. A fines de 2021 ya había llegado a casi 180.000 docentes. Su validez se evaluó en Punyab, Pakistán.</p>
+        <p>Coach, en más de 15 países, ayuda a convertir lo que ven los observadores en mejor formación para los docentes. Dirigí este trabajo junto con un <a href="https://thedocs.worldbank.org/en/doc/4c021a09383cd0e33ff4d8c5d1cac26d-0200022022/related/2022-Teach-Team-Final.pdf">equipo excelente</a> que llegó a 15 personas, más adelante con Adelle Pushparatnam como colíder. Empezamos con un presupuesto pequeño y con los años reunimos más de 10 millones de dólares, de Finlandia, Porticus y la Fundación Gates. Lo que aprendimos está en Teach, Eight Years On.</p>
+        <p class="links"><a href="../Teach_eight_years_on.pdf">Teach, Eight Years On (PDF, inglés)</a><a href="https://www.worldbank.org/en/topic/education/brief/teach-helping-countries-track-and-improve-teaching-quality">Teach</a><a href="https://documents1.worldbank.org/curated/en/872291641201520569/pdf/Teach-Primary-Observer-Manual.pdf">Manual del observador (PDF, inglés)</a><a href="https://www.worldbank.org/en/topic/teachers/brief/coach-helping-countries-accelerate-learning-by-improving-in-service-teacher-professional-development">Coach</a><a href="https://thedocs.worldbank.org/en/doc/5b7f39c1822ef0127c8596fe0fb1ced0-0200022022/original/Coach-Tools-and-Resources-20220324.pdf">Herramientas de Coach (PDF, inglés)</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="ideas" id="ideas">
+  <div class="wrap">
+    <h2 class="sec-h">Lo que he aprendido</h2>
+    <ol>
+      <li><h3>La misma tecnología puede enseñar o pensar por ti.</h3><p>En un estudio en Turquía, estudiantes de secundaria con acceso libre a la IA rindieron 17 % menos que sus compañeros cuando se la quitaron. En un estudio en Harvard, los estudiantes aprendieron más del doble con un tutor diseñado para hacerlos pensar. Lo que los separa es cómo está diseñada la herramienta y si un docente guía su uso.</p><p class="links"><a href="https://blogs.worldbank.org/en/education/is-ai-making-us-smarter-or-just-making-us-look-smart-">El blog (en inglés)</a></p></li>
+      <li><h3>Hay que medir lo que el estudiante puede hacer sin la IA.</h3><p>Un estudiante puede sacar la nota máxima en cada tarea y no aprender casi nada. Por eso medimos el aprendizaje semanas después, con problemas de otro tipo y sin el tutor.</p><p class="links"><a href="https://www.socialscienceregistry.org/trials/17917">Cómo se diseñó el ensayo de Lima</a></p></li>
+      <li><h3>El límite rara vez es la tecnología.</h3><p>La mayoría de los ministerios puede conseguir los modelos. Lo que suele faltar es un equipo cuyo trabajo sea probarlos. En seis semanas, nuestro equipo de cuatro personas usó IA para convertir un libro de texto nacional y las preguntas de los propios docentes en un banco de preguntas diagnósticas. La IA no reemplazó un proceso caro. Reemplazó la ausencia de uno.</p><p class="links"><a href="https://blogs.worldbank.org/en/latinamerica/binding-constraint-on-ai-in-education-latin-america">El blog (en inglés)</a></p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="lab">
+  <div class="wrap">
+    <h2 class="sec-h">En curso</h2>
+    <ul>
+      <li><h3>Gallito sin conexión</h3><p>El orientador sobre un modelo abierto pequeño que funciona sin internet en una computadora del colegio. Los primeros resultados son públicos, incluido dónde queda por debajo de la versión en la nube. Es un prototipo de investigación y no se usa en colegios.</p><p class="links"><a href="https://eligiendomicamino.org/offline/">Resultados y cómo funciona</a></p></li>
+      <li><h3>Teach + IA</h3><p>Modelos de lenguaje que puntúan observaciones de aula con Teach. Con cinco coautores estudio cuánto coinciden con observadores certificados, con clases grabadas del Perú. El paper está en revisión.</p><p class="links"><a href="https://redevidencia.org/iniciativas/teach-ia.html">Resumen</a></p></li>
+      <li><h3>Una demostración de fluidez lectora</h3><p>Alguien lee en voz alta y la página cuenta las palabras correctas por minuto, en el navegador. Hasta ahora solo se probó con voces adultas y sintéticas.</p><p class="links"><a href="https://ezequielmolina-lang.github.io/fluidez-lectora-demo/">Probarla</a></p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="writing" id="publications">
+  <div class="wrap">
+    <h2 class="sec-h">Textos</h2>
+    <div class="cols">
+      <div>
+        <p class="sub">Textos cortos</p>
+        <ul class="plain">
+          <li><a href="https://blogs.worldbank.org/en/latinamerica/from-learning-to-earning-an-ai-career-coach-for-students-choosing-what-comes-next">From learning to earning: an AI career coach for students choosing what comes next</a><span class="by">Con Carolina Lopez y Germán Reyes. Blog del Banco Mundial, 2026 (en inglés).</span></li>
+          <li><a href="https://blogs.worldbank.org/en/latinamerica/binding-constraint-on-ai-in-education-latin-america">La restricción principal de la IA en educación no es la tecnología. Es la cultura organizacional</a><span class="by">Con Jaime Saavedra. Blog del Banco Mundial, 2026 (en inglés).</span></li>
+          <li><a href="https://blogs.worldbank.org/en/education/is-ai-making-us-smarter-or-just-making-us-look-smart-">¿La IA nos hace más inteligentes o solo nos hace parecer inteligentes?</a><span class="by">Con Jaime Saavedra, Horacio Alvarez Marinelli y Cristóbal Cobo. Blog del Banco Mundial, 2025 (en inglés).</span></li>
+          <li><a href="https://blogs.worldbank.org/en/education/from-fear-to-opportunity--making-ai-work-for-education">Del miedo a la oportunidad: que la IA funcione para la educación</a><span class="by">Blog del Banco Mundial, 2024 (en inglés).</span></li>
+          <li><a href="https://blogs.worldbank.org/en/latinamerica/inteligencia-artificial-ia-privilegio-para-pocos-oportunidad-para-todos">IA en educación: ¿un privilegio para pocos o una oportunidad para todos?</a><span class="by">Blog del Banco Mundial, 2024 (en inglés).</span></li>
+        </ul>
+        <p class="sub">En revistas</p>
+        <ul class="plain">
+          <li><a href="https://www.tandfonline.com/doi/full/10.1080/03057925.2024.2304293">Teaching for all? Measuring the quality of inclusive practices across eight countries</a><span class="by">Con E. Carter, D. Luna Bazaldua, A. Pushparatnam y N. Singal. Compare, 2025.</span></li>
+          <li><a href="https://doi.org/10.14324/LRE.22.1.08">Evidence-based teaching: effective teaching practices in primary school classrooms</a><span class="by">Con E. Carter, A. Pushparatnam, S. Rimm-Kaufman, M. Tsapali y K. K.-Y. Wong. London Review of Education, 2024.</span></li>
+          <li><a href="https://www.sciencedirect.com/science/article/pii/S0742051X20313627">Measuring the quality of teaching practices in primary schools: assessing the validity of the Teach observation tool in Punjab, Pakistan</a><span class="by">Con S. F. Fatima, A. D. Ho, C. Melo, T. M. Wilichowski y A. Pushparatnam. Teaching and Teacher Education, 2020.</span></li>
+          <li><a href="https://www.aeaweb.org/articles?id=10.1257/jep.31.4.185">Enrollment Without Learning: Teacher Effort, Knowledge, and Skill in Primary Schools in Africa</a><span class="by">Con T. Bold, D. Filmer, G. Martin y otros. Journal of Economic Perspectives, 2017.</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sub">Informes</p>
+        <ul class="plain">
+          <li><a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf">Can EdTech Close Learning Gaps? Global Evidence from Digital Interventions</a><span class="by">Con A. Burneo, L. Dinarte-Diaz y C. Lopez. Documento de base del Informe sobre el Desarrollo Mundial 2026.</span></li>
+          <li><a href="https://documents1.worldbank.org/curated/en/099819207152612412/pdf/IDU-ed27ad79-875e-4491-877e-ca03e73222b5.pdf">Fragmentación en la educación parvularia e inequidad de financiamiento: lecciones a partir del caso de Chile</a><span class="by">Con A. Cortázar y F. Godoy. Banco Mundial, 2026.</span></li>
+          <li><a href="https://documents1.worldbank.org/curated/en/099734306182493324/pdf/IDU152823b13109c514ebd19c241a289470b6902.pdf">AI Revolution in Education: What You Need to Know</a><span class="by">Con C. Cobo, J. Pineda y H. Rovner. Banco Mundial, 2024.</span></li>
+          <li><a href="https://openknowledge.worldbank.org/entities/publication/81b862e6-fdda-470a-a142-4a7c43e7b049">AI Revolution in Higher Education: What You Need to Know</a><span class="by">Con E. Medina. Banco Mundial, 2025.</span></li>
+          <li><a href="https://documents1.worldbank.org/curated/en/099931007302544113/pdf/IDU-baaf52dd-348a-4f1c-a226-0f8d86c86094.pdf">Screen Time in Early Childhood Education: Balancing the Digital Scales</a><span class="by">Banco Mundial, 2025.</span></li>
+          <li><a href="https://documents1.worldbank.org/curated/en/099038209252435210/pdf/IDU-120af840-9d68-4ceb-b767-7c9bcf6bbc5d.pdf">Ceibal: Transforming Education in Uruguay through Technology</a><span class="by">Con C. Cobo, H. Rovner, A. Novali y J. Pineda. Banco Mundial, 2024.</span></li>
+          <li><a href="https://openknowledge.worldbank.org/server/api/core/bitstreams/55a34cfb-3183-45ce-ba2c-24c22748d0b5/content">Making Teacher Policy Work</a><span class="by">Con A. Pushparatnam, dirigí el equipo que lo escribió. Banco Mundial, 2023.</span></li>
+          <li><a href="https://www.worldbank.org/en/publication/wdr2017">World Development Report 2017: Governance and the Law</a><span class="by">Equipo central y autor de un capítulo. Banco Mundial, 2017.</span></li>
+        </ul>
+        <p class="rest">El resto está en <a href="https://scholar.google.com/citations?user=lLupDb8AAAAJ">Google Scholar</a> y en el <a href="https://blogs.worldbank.org/en/team/e/ezequiel-molina">blog del Banco Mundial</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>Sobre mí</h2>
+      <p>Me formé como economista en la Universidad Nacional de La Plata, en Argentina, y en Princeton, donde obtuve el doctorado en 2013. Empecé investigando pobreza y desigualdad.</p>
+      <p>En el Banco Mundial integré el equipo central del Informe sobre el Desarrollo Mundial 2017 y dirigí el trabajo global sobre docentes entre 2020 y 2023. He trabajado con gobiernos desde Afganistán, la RDP Lao y Mozambique hasta Chile, Brasil y Uruguay.</p>
+      <p>Trato de entender bien cómo funciona un sistema y de encontrar después una forma mejor y menos costosa de hacer las cosas, dentro de lo posible. En Mozambique, nuestra encuesta de 2014 encontró que <a href="https://documents1.worldbank.org/curated/en/287341468181503193/pdf/95999-WP-PUBLIC-Box391432B-ADD-SERIES-ENGLISH-WB-Mozambique-SDI-Brief.pdf">el 45 % de los docentes estaba ausente</a>. El gobierno lanzó después un programa, y una <a href="https://documents1.worldbank.org/curated/en/811891562864504006/pdf/Education-Service-Delivery-in-Mozambique-A-Second-Round-of-the-Service-Delivery-Indicators-Survey.pdf">segunda encuesta, en 2018</a>, encontró una ausencia cercana al 30 %. En Chile, la recomendación central de nuestro trabajo sobre el financiamiento de la educación parvularia <a href="https://www.bcn.cl/leychile/navegar?idNorma=1224471">se hizo ley en 2026</a> para los jardines de los servicios locales de educación pública.</p>
+      <p>En los proyectos que dirigieron otros, normalmente entré a fondo en un tema y propuse una forma nueva de trabajarlo. En Uruguay, por ejemplo, fue usar la observación de aula para dar retroalimentación a los docentes.</p>
+      <p>También programo y hago prototipos con IA. Así hice el <a href="https://mcp.redevidencia.org">conector de EvidencIA</a>, <a href="https://redevidencia.org/#evals">EvidencIA Evals</a>, que prueba una plataforma educativa antes de que la usen los estudiantes, la versión digital de El Director LIBRE y el sitio de capacitación docente del programa de Lima. Ahora trabajo en la plataforma para la siguiente etapa del programa, para estudiantes, docentes y especialistas de las UGEL.</p>
+      <p>Dentro del Banco escribo AI Tuesday, un boletín semanal sobre usos prácticos de la IA que llega a más de 10.000 colegas (<a href="https://forms.office.com/pages/responsepage.aspx?id=wP6iMWsmZ0y1bieW2PWcNj9cwX1RO45Olsisg0DYiBRUOFNOSVRVTjJJSk5QWERBOFRZMUpLQjhORC4u&origin=">el personal del Banco puede suscribirse aquí</a>).</p>
+    </div>
+    <div>
+      <p class="sub">Contacto</p>
+      <ul class="contact">
+        <li><a href="mailto:molina@worldbank.org">molina@worldbank.org</a></li>
+        <li><a href="https://www.worldbank.org/en/about/people/e/ezequiel-molina">Perfil en el Banco Mundial</a></li>
+        <li><a href="https://www.linkedin.com/in/ezequiel-molina-8a636884/">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=lLupDb8AAAAJ">Google Scholar</a></li>
+        <li><a href="../Ezequiel_Molina_CV.pdf">CV (PDF)</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>Actualizado en diciembre de 2026</div>
+    <div>Esta es una página personal, no un sitio del Banco Mundial. Las opiniones son mías y no reflejan necesariamente las del Grupo Banco Mundial, su Directorio Ejecutivo ni los gobiernos que representan. Nombrar una empresa o un producto no implica respaldarlo.</div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var fig = document.getElementById('question');
+    fig.classList.add('js');
+    var botones = fig.querySelectorAll('.opts button');
+    function elegir(k) {
+      fig.classList.remove('all'); fig.classList.add('picked');
+      botones.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.k === k ? 'true' : 'false'); });
+      fig.querySelectorAll('.note').forEach(function (n) { n.classList.toggle('on', n.dataset.k === k); });
+    }
+    botones.forEach(function (b) { b.addEventListener('click', function () { elegir(b.dataset.k); }); });
+    document.getElementById('all').addEventListener('click', function () {
+      fig.classList.add('all');
+      botones.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    });
+    var m = /[?&]pick=([a-d]|all)/.exec(location.search);
+    if (m) { if (m[1] === 'all') { fig.classList.add('all'); } else { elegir(m[1]); } }
+  })();
+</script>
+</body>
+</html>
