@@ -117,6 +117,12 @@
   .fig.fan img:nth-child(2) { transform: translateY(-10px); z-index: 2; }
   .fig.fan img:nth-child(3) { transform: rotate(5deg); }
   .fig img.hoja { width: 100%; max-height: none; background: #fff; }
+  .cine { position: relative; width: 100%; max-width: 400px; }
+  .cine video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; background: #fff; border-radius: 8px; box-shadow: 0 1px 2px rgba(20,23,31,.08), 0 22px 44px -26px rgba(20,23,31,.5); }
+  .cine .ver { position: absolute; left: 50%; bottom: 7%; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border: 0; border-radius: 999px; background: #14171f; color: #fff; font: 600 15px/1 Inter, system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
+  .cine .ver[hidden] { display: none; }
+  .cine .ver:hover { background: #000; }
+  .cine .ver:focus-visible { outline: 3px solid var(--accent, #b8500f); outline-offset: 3px; }
   .mapa { width: 100%; background: #fff; border-radius: 6px; padding: 8px 32px; box-shadow: 0 1px 2px rgba(20,23,31,.08), 0 22px 44px -26px rgba(20,23,31,.5); }
   .mapa a { display: block; padding: 19px 0 18px; border-top: 1px solid var(--rule); text-decoration: none; }
   .mapa a b { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.28rem; line-height: 1.25; color: var(--ink); }
@@ -323,7 +329,7 @@
     </article>
 
     <article class="plate flip" id="connector">
-      <div class="fig"><img src="../img/conector-es.jpg" alt="El conector muestra una respuesta con el estudio, la página y la frase exacta que la respaldan" width="900" height="1125" loading="lazy"></div>
+      <div class="fig vid"><div class="cine"><video controls playsinline preload="none" poster="../img/conector-video-es.jpg" src="https://redevidencia.org/img/video/evidencia-es.mp4" aria-label="Video: el conector de EvidencIA en un minuto" width="900" height="1125"></video><button type="button" class="ver" hidden aria-label="Video: el conector de EvidencIA en un minuto"><svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M0 0l12 7-12 7z" fill="currentColor"/></svg>Ver, 1 min</button></div></div>
       <div>
         <p class="k">De EvidencIA</p>
         <h3>El conector de EvidencIA</h3>
@@ -484,6 +490,13 @@
     var m = /[?&]pick=([a-d]|all)/.exec(location.search);
     if (m) { if (m[1] === 'all') { fig.classList.add('all'); } else { elegir(m[1]); } }
   })();
+</script>
+<script>
+document.querySelectorAll(".cine").forEach(function (c) {
+  var v = c.querySelector("video"), b = c.querySelector(".ver");
+  v.controls = false; b.hidden = false;
+  b.addEventListener("click", function () { b.hidden = true; v.controls = true; v.play(); v.focus(); });
+});
 </script>
 </body>
 </html>
